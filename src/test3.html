@@ -2,98 +2,237 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Responsive Flipkart Header</title>
-
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
-
-    <!-- Flowbite -->
-    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
-
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mega Menu</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
 <body class="bg-gray-100">
 
-    <div id="indicators-carousel" class="relative w-full" data-carousel="static">
-        <!-- Carousel wrapper -->
-        <div class="relative h-56 overflow-hidden rounded-base md:h-96">
-            <!-- Item 1 -->
-            <div class="hidden duration-700 ease-in-out" data-carousel-item="active">
-                <img src="/docs/images/carousel/carousel-1.svg"
-                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+    <nav class="hidden border-b border-gray-200 bg-white shadow-sm lg:block">
+        <!-- relative က ul ပေါ်မှာ: dropdown ကို nav အကျယ်အပြည့် ပေါ်စေဖို့ -->
+        <ul class="relative mx-auto flex max-w-7xl items-center justify-between px-6">
+
+            <!-- ========== Item: TVs & Appliances (dropdown ပါ) ========== -->
+            <li class="group">
+                <a href="#"
+                    class="flex items-center gap-1 py-3 text-sm font-semibold text-gray-900 group-hover:text-blue-600">
+                    TVs &amp; Appliances
+                    <svg class="size-3 text-gray-400 transition-transform duration-200 group-hover:rotate-180 group-hover:text-blue-600"
+                        viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd"
+                            d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.17l3.71-3.94a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z"
+                            clip-rule="evenodd" />
+                    </svg>
+                </a>
+
+                <!-- Dropdown panel -->
+                <div class="invisible absolute inset-x-0 top-full z-50 opacity-0
+                    transition-[opacity,visibility] duration-150
+                    group-hover:visible group-hover:opacity-100 group-hover:delay-100
+                    group-focus-within:visible group-focus-within:opacity-100">
+                    <div class="flex overflow-hidden border border-gray-200 bg-white shadow-xl">
+
+                        <!-- Column 1 -->
+                        <div class="min-w-0 flex-1 px-6 py-4 even:bg-gray-50">
+                            <a href="#"
+                                class="flex items-center gap-1 py-2 text-sm font-semibold text-gray-900 hover:text-blue-600">
+                                Television <span class="text-[10px] text-gray-400">▸</span>
+                            </a>
+                            <a href="#"
+                                class="flex items-center gap-1 py-2 text-sm font-semibold text-gray-900 hover:text-blue-600">
+                                New Launches <span class="text-[10px] text-gray-400">▸</span>
+                            </a>
+                            <a href="#"
+                                class="flex items-center gap-1 py-2 text-sm font-semibold text-gray-900 hover:text-blue-600">
+                                Smart &amp; Ultra HD <span class="text-[10px] text-gray-400">▸</span>
+                            </a>
+                            <a href="#" class="block py-2 text-sm font-semibold text-gray-900 hover:text-blue-600">Shop
+                                by Screen Size</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">28 - 32</a>
+                        </div>
+
+                        <!-- Column 2 -->
+                        <div class="min-w-0 flex-1 px-6 py-4 even:bg-gray-50">
+                            <a href="#"
+                                class="flex items-center gap-1 py-2 text-sm font-semibold text-gray-900 hover:text-blue-600">
+                                Washing Machine <span class="text-[10px] text-gray-400">▸</span>
+                            </a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Fully Automatic
+                                Front Load</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Semi Automatic
+                                Top Load</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Fully Automatic
+                                Top Load</a>
+
+                            <a href="#"
+                                class="mt-2 flex items-center gap-1 py-2 text-sm font-semibold text-gray-900 hover:text-blue-600">
+                                Air Conditioners <span class="text-[10px] text-gray-400">▸</span>
+                            </a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Inverter AC</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Split ACs</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Window ACs</a>
+
+                            <a href="#"
+                                class="mt-2 block py-2 text-sm font-semibold text-gray-900 hover:text-blue-600">Shop By
+                                Brand</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">LG</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Hitachi</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Carrier</a>
+                        </div>
+
+                        <!-- Column 3 -->
+                        <div class="min-w-0 flex-1 px-6 py-4 even:bg-gray-50">
+                            <a href="#"
+                                class="flex items-center gap-1 py-2 text-sm font-semibold text-gray-900 hover:text-blue-600">
+                                Kitchen Appliances <span class="text-[10px] text-gray-400">▸</span>
+                            </a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Microwave
+                                Ovens</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Oven Toaster
+                                Grills (OTG)</a>
+                            <a href="#"
+                                class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Juicer/Mixer/Grinder</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Electric
+                                Kettle</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Induction
+                                Cooktops</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Chimneys</a>
+                        </div>
+
+                        <!-- Column 4 -->
+                        <div class="min-w-0 flex-1 px-6 py-4 even:bg-gray-50">
+                            <a href="#"
+                                class="flex items-center gap-1 py-2 text-sm font-semibold text-gray-900 hover:text-blue-600">
+                                Small Home Appliances <span class="text-[10px] text-gray-400">▸</span>
+                            </a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Irons</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Water
+                                Purifiers</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Fans</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Air Coolers</a>
+
+                            <a href="#"
+                                class="mt-2 block py-2 text-sm font-semibold text-gray-900 hover:text-blue-600">Top
+                                Brands</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Philips</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Bajaj</a>
+                        </div>
+
+                        <!-- Column 5 -->
+                        <div class="min-w-0 flex-1 px-6 py-4 even:bg-gray-50">
+                            <a href="#" class="block py-2 text-sm font-semibold text-gray-900 hover:text-blue-600">New
+                                Launches</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">LG
+                                Refrigerators</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Whirlpool
+                                Refrigerators</a>
+                        </div>
+
+                    </div>
+                </div>
+            </li>
+
+            <!-- ========== Item: Men (dropdown ပါ) ========== -->
+            <li class="group">
+                <a href="#"
+                    class="flex items-center gap-1 py-3 text-sm font-semibold text-gray-900 group-hover:text-blue-600">
+                    Men
+                    <svg class="size-3 text-gray-400 transition-transform duration-200 group-hover:rotate-180 group-hover:text-blue-600"
+                        viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd"
+                            d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.17l3.71-3.94a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z"
+                            clip-rule="evenodd" />
+                    </svg>
+                </a>
+
+                <div class="invisible absolute inset-x-0 top-full z-50 opacity-0
+                    transition-[opacity,visibility] duration-150
+                    group-hover:visible group-hover:opacity-100 group-hover:delay-100
+                    group-focus-within:visible group-focus-within:opacity-100">
+                    <div class="flex overflow-hidden border border-gray-200 bg-white shadow-xl">
+                        <div class="min-w-0 flex-1 px-6 py-4 even:bg-gray-50">
+                            <a href="#" class="block py-2 text-sm font-semibold text-gray-900 hover:text-blue-600">Top
+                                Wear</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">T-Shirts</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Shirts</a>
+                        </div>
+                        <div class="min-w-0 flex-1 px-6 py-4 even:bg-gray-50">
+                            <a href="#"
+                                class="block py-2 text-sm font-semibold text-gray-900 hover:text-blue-600">Winter
+                                Wear</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Jackets</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Sweatshirts</a>
+                        </div>
+                        <div class="min-w-0 flex-1 px-6 py-4 even:bg-gray-50">
+                            <a href="#"
+                                class="block py-2 text-sm font-semibold text-gray-900 hover:text-blue-600">Footwear</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Sports Shoes</a>
+                            <a href="#" class="block py-1.5 text-sm text-gray-600 hover:text-blue-600">Sneakers</a>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+            <!-- ========== Item: dropdown မပါ ========== -->
+            <li>
+                <a href="#" class="block py-3 text-sm font-semibold text-gray-900 hover:text-blue-600">Flights</a>
+            </li>
+            <li>
+                <a href="#" class="block py-3 text-sm font-semibold text-gray-900 hover:text-blue-600">Offer Zone</a>
+            </li>
+
+        </ul>
+    </nav>
+
+
+    <!-- category list -->
+    <!-- parent -->
+    <div class="relative group inline-block">
+        <!-- child1 -->
+        <span class="text-sm text-blue-500 tracking-widest">Categories</span>
+
+        <!-- child2 -->
+        <div
+            class="bg-white w-32 rounded-lg shadow-lg shadow-blue-100 py-2 space-y-2 hidden absolute group-hover:block">
+            <!-- parent2 -->
+            <div class="relative group/sub1">
+                <!-- children1 of parent2 -->
+                <a href="" class="text-xs tracking-wide block px-2 hover:bg-gray-100">Arsenal1</a>
+
+                <!-- children2 of parent2 -->
+                <div
+                    class="bg-white w-32 rounded-lg shadow-lg shadow-blue-100 py-2 space-y-2 hidden absolute group-hover/sub1:block left-full -top-6">
+                    <a href="" class="text-xs tracking-wide block px-2 hover:bg-gray-100">Arsenal1</a>
+                    <a href="" class="text-xs tracking-wide block px-2 hover:bg-gray-100">Arsenal1</a>
+                    <a href="" class="text-xs tracking-wide block px-2 hover:bg-gray-100">Arsenal1</a>
+                    <a href="" class="text-xs tracking-wide block px-2 hover:bg-gray-100">Arsenal1</a>
+                    <a href="" class="text-xs tracking-wide block px-2 hover:bg-gray-100">Arsenal1</a>
+                </div>
             </div>
-            <!-- Item 2 -->
-            <div class="hidden duration-700 ease-in-out" data-carousel-item>
-                <img src="/docs/images/carousel/carousel-2.svg"
-                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+
+            <!-- parent3 -->
+            <div class="relative group/sub2">
+                <!-- child 1 of parent3 -->
+                <a href="" class="text-xs tracking-wide block px-2 hover:bg-gray-100">Arsenal2</a>
+                <!-- child2 of parent3 -->
+                <div
+                    class="bg-white w-32 rounded-lg shadow-lg shadow-blue-100 py-2 space-y-2 hidden absolute group-hover/sub2:block left-full -top-8">
+                    <a href="" class="text-xs tracking-wide block px-2 hover:bg-gray-100">Arsenal2</a>
+                    <a href="" class="text-xs tracking-wide block px-2 hover:bg-gray-100">Arsenal2</a>
+                    <a href="" class="text-xs tracking-wide block px-2 hover:bg-gray-100">Arsenal2</a>
+                    <a href="" class="text-xs tracking-wide block px-2 hover:bg-gray-100">Arsenal2</a>
+                    <a href="" class="text-xs tracking-wide block px-2 hover:bg-gray-100">Arsenal2</a>
+                </div>
             </div>
-            <!-- Item 3 -->
-            <div class="hidden duration-700 ease-in-out" data-carousel-item>
-                <img src="/docs/images/carousel/carousel-3.svg"
-                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
-            </div>
-            <!-- Item 4 -->
-            <div class="hidden duration-700 ease-in-out" data-carousel-item>
-                <img src="/docs/images/carousel/carousel-4.svg"
-                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
-            </div>
-            <!-- Item 5 -->
-            <div class="hidden duration-700 ease-in-out" data-carousel-item>
-                <img src="/docs/images/carousel/carousel-5.svg"
-                    class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
-            </div>
+
+            <a href="" class="text-xs tracking-wide block px-2 hover:bg-gray-100">Arsenal3</a>
+            <a href="" class="text-xs tracking-wide block px-2 hover:bg-gray-100">Arsenal4</a>
+            <a href="" class="text-xs tracking-wide block px-2 hover:bg-gray-100">Arsenal5</a>
         </div>
-        <!-- Slider indicators -->
-        <div class="absolute z-30 flex -translate-x-1/2 space-x-3 rtl:space-x-reverse bottom-5 left-1/2">
-            <button type="button" class="w-3 h-3 rounded-base" aria-current="true" aria-label="Slide 1"
-                data-carousel-slide-to="0"></button>
-            <button type="button" class="w-3 h-3 rounded-base" aria-current="false" aria-label="Slide 2"
-                data-carousel-slide-to="1"></button>
-            <button type="button" class="w-3 h-3 rounded-base" aria-current="false" aria-label="Slide 3"
-                data-carousel-slide-to="2"></button>
-            <button type="button" class="w-3 h-3 rounded-base" aria-current="false" aria-label="Slide 4"
-                data-carousel-slide-to="3"></button>
-            <button type="button" class="w-3 h-3 rounded-base" aria-current="false" aria-label="Slide 5"
-                data-carousel-slide-to="4"></button>
-        </div>
-        <!-- Slider controls -->
-        <button type="button"
-            class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
-            data-carousel-prev>
-            <span
-                class="inline-flex items-center justify-center w-10 h-10 rounded-base bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-                <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
-                    width="24" height="24" fill="none" viewBox="0 0 24 24">
-                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                        d="m15 19-7-7 7-7" />
-                </svg>
-                <span class="sr-only">Previous</span>
-            </span>
-        </button>
-        <button type="button"
-            class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
-            data-carousel-next>
-            <span
-                class="inline-flex items-center justify-center w-10 h-10 rounded-base bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-                <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
-                    width="24" height="24" fill="none" viewBox="0 0 24 24">
-                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                        d="m9 5 7 7-7 7" />
-                </svg>
-                <span class="sr-only">Next</span>
-            </span>
-        </button>
     </div>
 
-
-
-    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
 </body>
 
 </html>

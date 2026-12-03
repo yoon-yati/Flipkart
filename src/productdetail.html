@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Product Details | Flipkart Style</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
@@ -49,10 +49,222 @@
     </style>
 </head>
 
-<body class="bg-[#f1f3f6] text-[#212121]">
+<body class="bg-[#f1f3f6] text-[#212121] mx-auto max-w-[1280px] bg-white px-4 pb-8">
     <!-- Header -->
-    <header class="sticky top-0 z-40 border-b bg-white">
-        <div class="mx-auto flex max-w-[1400px] items-center gap-5 px-4 py-3">
+    <header class="sticky border-b top-0 z-40 bg-white">
+        <div class="mx-auto flex items-center gap-5 max-w-350 px-4 py-3">
+            <div class="flex shrink-0 rounded-xl bg-yellow-300 px-5 py-3 font-bold italic text-blue-700">
+                Flipkart
+            </div>
+            <div class="flex flex-1 items-center rounded-2xl border-2 border-blue-500 px-4">
+                <span class="text-xl text-slate-500">⌕</span>
+                <input id="searchBox" type="text" placeholder="Search for  Products,Brands and More"
+                    class="w-full h-10 outline-none px-3" />
+            </div>
+            <div class="flex items-center justify-end gap-3">
+                <!-- parent -->
+                <div class="relative group inline-block">
+                    <!-- child1 -->
+                    <div class="flex items-center gap-1 font-semibold group-hover:text-blue-600 text-sm">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="size-6">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M17.982 18.725A7.488 7.488 0 0 0 12 15.75a7.488 7.488 0 0 0-5.982 2.975m11.963 0a9 9 0 1 0-11.963 0m11.963 0A8.966 8.966 0 0 1 12 21a8.966 8.966 0 0 1-5.982-2.275M15 9.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                        </svg>
+
+                        Login
+                        <svg class="size-3 text-gray-400 transition-transform duration-200 group-hover:rotate-180 group-hover:text-blue-600"
+                            viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd"
+                                d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.17l3.71-3.94a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </div>
+
+                    <!-- child2 -->
+                    <div class="bg-white absolute w-80 rounded-lg shadow-lg hidden group-hover:block -left-full top-5">
+                        <a href=""
+                            class="flex block gap-2 px-4 py-2 hover:bg-gradient-to-r hover:from-cyan-300 hover:via-cyan-100 hover:to-white hover:text-gray-900 rounded-lg transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M17.982 18.725A7.488 7.488 0 0 0 12 15.75a7.488 7.488 0 0 0-5.982 2.975m11.963 0a9 9 0 1 0-11.963 0m11.963 0A8.966 8.966 0 0 1 12 21a8.966 8.966 0 0 1-5.982-2.275M15 9.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                            </svg>
+
+                            My Profile
+                        </a>
+                        <a href=""
+                            class="flex block gap-2 px-4 py-2 hover:bg-gradient-to-r hover:from-cyan-300 hover:via-cyan-100 hover:to-white hover:text-gray-900 rounded-lg transition-all duration-300"><img
+                                src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/fkplus-f1a046.svg"
+                                alt="" class="size-5"> Flipkart Plus Zone</a>
+                        <a href=""
+                            class="flex block gap-2 px-4 py-2 hover:bg-gradient-to-r hover:from-cyan-300 hover:via-cyan-100 hover:to-white hover:text-gray-900 rounded-lg transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1.25em" height="1.25em" viewBox="0 0 16 16">
+                                <path d="M0 0h16v16H0z" fill="none" />
+                                <path fill="none" stroke="currentColor" stroke-linejoin="round"
+                                    d="M1.584 4.5L8 1.583L14.417 4.5m-12.833 0L8 7.417M1.584 4.5v6.417L8 14.417m0-7L14.417 4.5M8 7.417v7M14.417 4.5v6.417L8 14.417M11 3L5 6v7" />
+                            </svg>
+                            Orders
+                        </a>
+                        <a href=""
+                            class="flex block gap-2 px-4 py-2 hover:bg-gradient-to-r hover:from-cyan-300 hover:via-cyan-100 hover:to-white hover:text-gray-900 rounded-lg transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1.25em" height="1.25em"
+                                viewBox="0 0 1024 1024">
+                                <path d="M0 0h1024v1024H0z" fill="none" />
+                                <path fill="currentColor"
+                                    d="M923 283.6a260 260 0 0 0-56.9-82.8a264.4 264.4 0 0 0-84-55.5A265.3 265.3 0 0 0 679.7 125c-49.3 0-97.4 13.5-139.2 39q-15 9.15-28.5 20.1q-13.5-10.95-28.5-20.1c-41.8-25.5-89.9-39-139.2-39c-35.5 0-69.9 6.8-102.4 20.3c-31.4 13-59.7 31.7-84 55.5a258.4 258.4 0 0 0-56.9 82.8c-13.9 32.3-21 66.6-21 101.9c0 33.3 6.8 68 20.3 103.3c11.3 29.5 27.5 60.1 48.2 91c32.8 48.9 77.9 99.9 133.9 151.6c92.8 85.7 184.7 144.9 188.6 147.3l23.7 15.2c10.5 6.7 24 6.7 34.5 0l23.7-15.2c3.9-2.5 95.7-61.6 188.6-147.3c56-51.7 101.1-102.7 133.9-151.6c20.7-30.9 37-61.5 48.2-91c13.5-35.3 20.3-70 20.3-103.3c.1-35.3-7-69.6-20.9-101.9M512 814.8S156 586.7 156 385.5C156 283.6 240.3 201 344.3 201c73.1 0 136.5 40.8 167.7 100.4C543.2 241.8 606.6 201 679.7 201c104 0 188.3 82.6 188.3 184.5c0 201.2-356 429.3-356 429.3" />
+                            </svg>
+                            Wishlist</a>
+                        <a href=""
+                            class="flex block gap-2 px-4 py-2 hover:bg-gradient-to-r hover:from-cyan-300 hover:via-cyan-100 hover:to-white hover:text-gray-900 rounded-lg transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1.25em" height="1.25em" viewBox="0 0 16 16">
+                                <path d="M0 0h16v16H0z" fill="none" />
+                                <path fill="currentColor"
+                                    d="M2.97 1.35A1 1 0 0 1 3.73 1h8.54a1 1 0 0 1 .76.35l2.609 3.044A1.5 1.5 0 0 1 16 5.37v.255a2.375 2.375 0 0 1-4.25 1.458A2.37 2.37 0 0 1 9.875 8A2.37 2.37 0 0 1 8 7.083A2.37 2.37 0 0 1 6.125 8a2.37 2.37 0 0 1-1.875-.917A2.375 2.375 0 0 1 0 5.625V5.37a1.5 1.5 0 0 1 .361-.976zm1.78 4.275a1.375 1.375 0 0 0 2.75 0a.5.5 0 0 1 1 0a1.375 1.375 0 0 0 2.75 0a.5.5 0 0 1 1 0a1.375 1.375 0 1 0 2.75 0V5.37a.5.5 0 0 0-.12-.325L12.27 2H3.73L1.12 5.045A.5.5 0 0 0 1 5.37v.255a1.375 1.375 0 0 0 2.75 0a.5.5 0 0 1 1 0M1.5 8.5A.5.5 0 0 1 2 9v6h1v-5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v5h6V9a.5.5 0 0 1 1 0v6h.5a.5.5 0 0 1 0 1H.5a.5.5 0 0 1 0-1H1V9a.5.5 0 0 1 .5-.5M4 15h3v-5H4zm5-5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zm3 0h-2v3h2z" />
+                            </svg>
+                            Become a Seller</a>
+                        <a href=""
+                            class="flex block gap-2 px-4 py-2 hover:bg-gradient-to-r hover:from-cyan-300 hover:via-cyan-100 hover:to-white hover:text-gray-900 rounded-lg transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1.25em" height="1.25em" viewBox="0 0 24 24">
+                                <path d="M0 0h24v24H0z" fill="none" />
+                                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="1.5"
+                                    d="M7 10h10a3.5 3.5 0 0 1 3.5 3.5v4A3.5 3.5 0 0 1 17 21H7a3.5 3.5 0 0 1-3.5-3.5v-4A3.5 3.5 0 0 1 7 10M4.25 6.5h15.5a1.75 1.75 0 0 1 1.75 1.75A1.75 1.75 0 0 1 19.75 10H4.25A1.75 1.75 0 0 1 2.5 8.25A1.75 1.75 0 0 1 4.25 6.5m7.75 0V21m0-14.5C12 3 8 3 8.5 5C9 6.5 12 6.5 12 6.5m0 0C12 3 16 3 15.5 5C15 6.5 12 6.5 12 6.5" />
+                            </svg>
+                            Rewards</a>
+                        <a href=""
+                            class="flex block gap-2 px-4 py-2 hover:bg-gradient-to-r hover:from-cyan-300 hover:via-cyan-100 hover:to-white hover:text-gray-900 rounded-lg transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1.25em" height="1.25em" viewBox="0 0 24 24">
+                                <path d="M0 0h24v24H0z" fill="none" />
+                                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="1.5"
+                                    d="M7 10h10a3.5 3.5 0 0 1 3.5 3.5v4A3.5 3.5 0 0 1 17 21H7a3.5 3.5 0 0 1-3.5-3.5v-4A3.5 3.5 0 0 1 7 10M4.25 6.5h15.5a1.75 1.75 0 0 1 1.75 1.75A1.75 1.75 0 0 1 19.75 10H4.25A1.75 1.75 0 0 1 2.5 8.25A1.75 1.75 0 0 1 4.25 6.5m7.75 0V21m0-14.5C12 3 8 3 8.5 5C9 6.5 12 6.5 12 6.5m0 0C12 3 16 3 15.5 5C15 6.5 12 6.5 12 6.5" />
+                            </svg>
+                            Gift Cards</a>
+                        <a href=""
+                            class="flex block gap-2 px-4 py-2 hover:bg-gradient-to-r hover:from-cyan-300 hover:via-cyan-100 hover:to-white hover:text-gray-900 rounded-lg transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1.5em" height="1.5em" viewBox="0 0 24 24">
+                                <path d="M0 0h24v24H0z" fill="none" />
+                                <path fill="currentColor" fill-rule="evenodd"
+                                    d="M13 3a1 1 0 1 0-2 0v.75h-.557A4.214 4.214 0 0 0 6.237 7.7l-.221 3.534a7.4 7.4 0 0 1-1.308 3.754a1.617 1.617 0 0 0 1.135 2.529l3.407.408V19a2.75 2.75 0 1 0 5.5 0v-1.075l3.407-.409a1.617 1.617 0 0 0 1.135-2.528a7.4 7.4 0 0 1-1.308-3.754l-.221-3.533a4.214 4.214 0 0 0-4.206-3.951H13zm-2.557 2.25a2.714 2.714 0 0 0-2.709 2.544l-.22 3.534a8.9 8.9 0 0 1-1.574 4.516a.117.117 0 0 0 .082.183l3.737.449c1.489.178 2.993.178 4.482 0l3.737-.449a.117.117 0 0 0 .082-.183a8.9 8.9 0 0 1-1.573-4.516l-.221-3.534a2.714 2.714 0 0 0-2.709-2.544zm1.557 15c-.69 0-1.25-.56-1.25-1.25v-.75h2.5V19c0 .69-.56 1.25-1.25 1.25"
+                                    clip-rule="evenodd" />
+                            </svg>
+                            Notifications Preferences</a>
+                        <a href=""
+                            class="flex block gap-2 px-4 py-2 hover:bg-gradient-to-r hover:from-cyan-300 hover:via-cyan-100 hover:to-white hover:text-gray-900 rounded-lg transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1.25em" height="1.25em" viewBox="0 0 24 24">
+                                <path d="M0 0h24v24H0z" fill="none" />
+                                <path fill="currentColor"
+                                    d="M12 23v-2h7v-1h-4v-8h4v-1q0-2.9-2.05-4.95T12 4T7.05 6.05T5 11v1h4v8H5q-.825 0-1.412-.587T3 18v-7q0-1.85.713-3.488T5.65 4.65t2.863-1.937T12 2t3.488.713T18.35 4.65t1.938 2.863T21 11v10q0 .825-.587 1.413T19 23zm-7-5h2v-4H5zm12 0h2v-4h-2zM5 14h2zm12 0h2z" />
+                            </svg>
+                            24x7 Customer Care</a>
+                        <a href=""
+                            class="flex block gap-2 px-4 py-2 hover:bg-gradient-to-r hover:from-cyan-300 hover:via-cyan-100 hover:to-white hover:text-gray-900 rounded-lg transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1.25em" height="1.25em" viewBox="0 0 48 48">
+                                <path d="M0 0h48v48H0z" fill="none" />
+                                <defs>
+                                    <mask id="SVGPO1YRdtn">
+                                        <g fill="none">
+                                            <circle cx="24" cy="24" r="20" fill="#555" stroke="#fff"
+                                                stroke-linecap="round" stroke-linejoin="round" stroke-width="4" />
+                                            <path stroke="#fff" stroke-linecap="round" stroke-linejoin="round"
+                                                stroke-width="4" d="m38 38l-3-3M10 10l3 3" />
+                                            <path fill="#555" d="M21.143 28L18 17l-3.143 11z" />
+                                            <path stroke="#fff" stroke-linecap="round" stroke-linejoin="round"
+                                                stroke-width="4"
+                                                d="m14 31l.857-3M22 31l-.857-3m0 0L18 17l-3.143 11m6.286 0h-6.286" />
+                                            <path fill="#555" stroke="#fff" stroke-linecap="round"
+                                                stroke-linejoin="round" stroke-width="4"
+                                                d="M35 24c0 5-3.582 7-8 7V17c4.418 0 8 2 8 7" />
+                                        </g>
+                                    </mask>
+                                </defs>
+                                <path fill="currentColor" d="M0 0h48v48H0z" mask="url(#SVGPO1YRdtn)" />
+                            </svg>
+                            Advertise</a>
+                        <a href=""
+                            class="flex block gap-2 px-4 py-2 hover:bg-gradient-to-r hover:from-cyan-300 hover:via-cyan-100 hover:to-white hover:text-gray-900 rounded-lg transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1.25em" height="1.25em" viewBox="0 0 24 24">
+                                <path d="M0 0h24v24H0z" fill="none" />
+                                <g fill="none">
+                                    <path fill="currentColor" fill-rule="evenodd"
+                                        d="M1.78 12a10.22 10.22 0 1 0 20.44 0a10.22 10.22 0 0 0-20.44 0m4.72 1.6h11v1.9l-1.54 1l-8.41-.13l-1.04-.86z"
+                                        clip-rule="evenodd" opacity=".2" />
+                                    <circle cx="12" cy="12" r="10.22" stroke="currentColor" stroke-linecap="round"
+                                        stroke-linejoin="round" stroke-width="1.5" transform="rotate(90 12 12)" />
+                                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                        stroke-width="1.5"
+                                        d="M12 6.18v6.62m-3.56-2.15l.73.73c1.33 1.33 2 2 2.83 2s1.5-.66 2.83-2l.73-.73m-9.06 3.2c0 .95 0 1.42.21 1.77q.2.33.54.54c.35.2.83.2 1.77.2h5.96c.94 0 1.42 0 1.77-.2q.33-.2.54-.54c.2-.35.2-.82.2-1.77" />
+                                </g>
+                            </svg>
+                            Download App</a>
+                    </div>
+                </div>
+                <div class="relative group inline-block">
+                    <!-- child1 -->
+                    <div class="flex items-center gap-1 font-semibold group-hover:text-blue-600 text-sm">
+                        More
+                        <svg class="size-3 text-gray-400 transition-transform duration-200 group-hover:rotate-180 group-hover:text-blue-600"
+                            viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd"
+                                d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.17l3.71-3.94a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </div>
+
+                    <!-- child2 -->
+                    <div class="bg-white absolute w-80 rounded-lg shadow-lg hidden group-hover:block -left-full top-5">
+                        <a href=""
+                            class="flex block gap-2 px-4 py-2 hover:bg-gradient-to-r hover:from-cyan-300 hover:via-cyan-100 hover:to-white hover:text-gray-900 rounded-lg transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1.25em" height="1.25em" viewBox="0 0 16 16">
+                                <path d="M0 0h16v16H0z" fill="none" />
+                                <path fill="currentColor"
+                                    d="M2.97 1.35A1 1 0 0 1 3.73 1h8.54a1 1 0 0 1 .76.35l2.609 3.044A1.5 1.5 0 0 1 16 5.37v.255a2.375 2.375 0 0 1-4.25 1.458A2.37 2.37 0 0 1 9.875 8A2.37 2.37 0 0 1 8 7.083A2.37 2.37 0 0 1 6.125 8a2.37 2.37 0 0 1-1.875-.917A2.375 2.375 0 0 1 0 5.625V5.37a1.5 1.5 0 0 1 .361-.976zm1.78 4.275a1.375 1.375 0 0 0 2.75 0a.5.5 0 0 1 1 0a1.375 1.375 0 0 0 2.75 0a.5.5 0 0 1 1 0a1.375 1.375 0 1 0 2.75 0V5.37a.5.5 0 0 0-.12-.325L12.27 2H3.73L1.12 5.045A.5.5 0 0 0 1 5.37v.255a1.375 1.375 0 0 0 2.75 0a.5.5 0 0 1 1 0M1.5 8.5A.5.5 0 0 1 2 9v6h1v-5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v5h6V9a.5.5 0 0 1 1 0v6h.5a.5.5 0 0 1 0 1H.5a.5.5 0 0 1 0-1H1V9a.5.5 0 0 1 .5-.5M4 15h3v-5H4zm5-5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zm3 0h-2v3h2z" />
+                            </svg>
+                            Become a Seller</a>
+                        <a href=""
+                            class="flex block gap-2 px-4 py-2 hover:bg-gradient-to-r hover:from-cyan-300 hover:via-cyan-100 hover:to-white hover:text-gray-900 rounded-lg transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1.25em" height="1.25em" viewBox="0 0 24 24">
+                                <path d="M0 0h24v24H0z" fill="none" />
+                                <path fill="currentColor"
+                                    d="M12 22q-.825 0-1.412-.587T10 20h4q0 .825-.587 1.413T12 22m-8-3v-2h2v-7q0-2.1 1.263-3.725t3.287-2.1q-.25.55-.387 1.15T9.975 6.55Q9.1 7.075 8.55 7.975T8 10v7h8v-3.05q.5.075 1 .075t1-.075V17h2v2zm12-7l-.3-1.5q-.3-.125-.562-.262T14.6 9.9l-1.45.45l-1-1.7l1.15-1q-.05-.325-.05-.65t.05-.65l-1.15-1l1-1.7l1.45.45q.275-.2.538-.338T15.7 3.5L16 2h2l.3 1.5q.3.125.563.263t.537.337l1.45-.45l1 1.7l-1.15 1q.05.325.05.65t-.05.65l1.15 1l-1 1.7l-1.45-.45q-.275.2-.537.338t-.563.262L18 12zm2.413-3.588Q19 7.826 19 7t-.587-1.412T17 5t-1.412.588T15 7t.588 1.413T17 9t1.413-.587" />
+                            </svg>
+
+                            Notifications Settings</a>
+                        <a href=""
+                            class="flex block gap-2 px-4 py-2 hover:bg-gradient-to-r hover:from-cyan-300 hover:via-cyan-100 hover:to-white hover:text-gray-900 rounded-lg transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1.25em" height="1.25em" viewBox="0 0 24 24">
+                                <path d="M0 0h24v24H0z" fill="none" />
+                                <path fill="currentColor"
+                                    d="M12 23v-2h7v-1h-4v-8h4v-1q0-2.9-2.05-4.95T12 4T7.05 6.05T5 11v1h4v8H5q-.825 0-1.412-.587T3 18v-7q0-1.85.713-3.488T5.65 4.65t2.863-1.937T12 2t3.488.713T18.35 4.65t1.938 2.863T21 11v10q0 .825-.587 1.413T19 23zm-7-5h2v-4H5zm12 0h2v-4h-2zM5 14h2zm12 0h2z" />
+                            </svg>
+                            24x7 Customer Care</a>
+                        <a href=""
+                            class="flex block gap-2 px-4 py-2 hover:bg-gradient-to-r hover:from-cyan-300 hover:via-cyan-100 hover:to-white hover:text-gray-900 rounded-lg transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1.25em" height="1.25em" viewBox="0 0 48 48">
+                                <path d="M0 0h48v48H0z" fill="none" />
+                                <ellipse cx="33.164" cy="22.616" fill="none" stroke="currentColor"
+                                    stroke-linecap="round" stroke-linejoin="round" rx="8.879" ry="17.083"
+                                    transform="rotate(-21.248 33.164 22.616)" />
+                                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    d="m37.026 38.831l-26.928-1.447A5.6 5.6 0 0 1 4.5 31.786c0-1.544.772-3.089 1.737-4.15L25.444 7.657" />
+                                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    d="M19.46 37.866c-1.93-.193-4.536-3.185-6.177-7.431c-1.64-4.15-1.737-8.011-.58-9.555m26.349 0l-9.555 8.3c2.8 4.922 6.37 7.818 8.88 6.853c3.088-1.255 3.378-8.011.675-15.153m-1.64-3.764l-9.652 8.396a7 7 0 0 1-.29-.772c-2.895-7.431-2.605-14.38.483-15.635c2.703-.965 6.563 2.51 9.459 8.01ZM19.942 38.06zc0 2.026-1.64 3.57-3.764 3.57s-3.764-1.544-3.764-3.474v-.483" />
+                            </svg>
+
+                            Advertise</a>
+
+                    </div>
+                </div>
+                <button class="px-2">Cart <span id="cartCount"
+                        class="rounded-full bg-red-500 text-white px-1.5">0</span></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- shrink-0 မပါရင် — Flex container ထဲမှာ နေရာမလောက်တဲ့အခါ item တွေ ကျုံ့နိုင်တယ်။shrink-0 ပါရင် — သတ်မှတ်ထားတဲ့ width ကို မကျုံ့စေဘူး။ -->
+    <!-- <header class="sticky top-0 z-40 border-b bg-white">
+        <div class="mx-auto flex max-w-350 items-center gap-5 px-4 py-3">
             <a href="#"
                 class="flex shrink-0 items-center gap-2 rounded-xl bg-yellow-300 px-5 py-3 font-bold italic text-blue-700">
                 <span class="text-xl">f</span> Flipkart <span class="text-xs not-italic">⌄</span>
@@ -67,12 +279,12 @@
             <button class="whitespace-nowrap px-2">🛒 Cart <span id="cartCount"
                     class="rounded-full bg-red-500 px-1.5 text-xs text-white">0</span></button>
         </div>
-    </header>
+    </header> -->
 
     <main class="mx-auto max-w-[1280px] bg-white px-4 pb-8">
         <nav class="overflow-x-auto whitespace-nowrap py-4 text-sm text-slate-500 no-scrollbar">
-            <span id="breadcrumbPath"></span> / <span id="breadcrumbName"
-                class="text-slate-700"></span>
+            <span id="breadcrumbPath"></span> /
+            <span id="breadcrumbName" class="text-slate-700"></span>
         </nav>
 
         <div class="grid grid-cols-1 gap-5 lg:grid-cols-[minmax(0,1.45fr)_minmax(420px,1fr)]">
@@ -85,11 +297,14 @@
             <section class="min-w-0 lg:pl-1">
                 <div class="mb-5 rounded-lg bg-slate-100 p-2 text-sm">
                     <div class="flex items-center gap-3">
-                        <img id="adImage" class="h-12 w-12 rounded object-cover" alt="">
+                        <img id="adImage" class="h-12 w-12 rounded object-cover" alt="" />
                         <div class="min-w-0 flex-1">
                             <p id="adTitle" class="truncate text-slate-700"></p>
-                            <p class="text-xs font-semibold text-green-700"><span id="adDiscount"></span> <span
-                                    id="adOldPrice" class="text-slate-500 line-through"></span> <span id="adPrice"></span></p>
+                            <p class="text-xs font-semibold text-green-700">
+                                <span id="adDiscount"></span>
+                                <span id="adOldPrice" class="text-slate-500 line-through"></span>
+                                <span id="adPrice"></span>
+                            </p>
                         </div>
                         <span class="rounded bg-slate-300 px-2 py-1 text-xs text-white">AD</span>
                     </div>
@@ -97,8 +312,10 @@
 
                 <div id="colorSection" class="mb-5">
                     <div class="mb-2 flex items-center justify-between">
-                        <h2 class="font-semibold">Selected Color: <span id="selectedColorText"
-                                class="font-normal"></span></h2>
+                        <h2 class="font-semibold">
+                            Selected Color:
+                            <span id="selectedColorText" class="font-normal"></span>
+                        </h2>
                         <button id="shareButton" class="text-xl" title="Share">♧</button>
                     </div>
                     <div id="colorOptions" class="flex flex-wrap gap-4"></div>
@@ -107,11 +324,14 @@
                 <div id="sizeSection" class="mb-6">
                     <div class="mb-3 flex items-center gap-3">
                         <h2 id="sizeLabel" class="font-semibold">Select Size</h2>
-                        <button class="text-sm font-semibold text-blue-600" id="sizeChartButton">Size Chart</button>
+                        <button class="text-sm font-semibold text-blue-600" id="sizeChartButton">
+                            Size Chart
+                        </button>
                     </div>
                     <div id="sizeOptions" class="flex flex-wrap gap-2"></div>
-                    <p id="sizeError" class="mt-2 hidden text-xs text-red-600">Please select a size before adding to
-                        cart.</p>
+                    <p id="sizeError" class="mt-2 hidden text-xs text-red-600">
+                        Please select a size before adding to cart.
+                    </p>
                 </div>
 
                 <div class="mb-4">
@@ -133,7 +353,9 @@
                         <span id="oldPrice" class="text-xl text-slate-500 line-through"></span>
                         <span id="price" class="text-3xl font-bold"></span>
                     </div>
-                    <p class="mt-1 text-sm font-semibold text-green-700">Inclusive of all taxes</p>
+                    <p class="mt-1 text-sm font-semibold text-green-700">
+                        Inclusive of all taxes
+                    </p>
                 </div>
 
                 <div class="mb-5 overflow-hidden rounded-t-xl">
@@ -142,9 +364,13 @@
                     </div>
                     <div class="border border-t-0 p-4 text-sm">
                         <p class="font-semibold">Bank Offer</p>
-                        <p class="mt-1 text-slate-600">Get 10% off on selected bank cards. Check eligibility at
-                            checkout.</p>
-                        <button class="mt-2 font-semibold text-blue-600">View all offers</button>
+                        <p class="mt-1 text-slate-600">
+                            Get 10% off on selected bank cards. Check eligibility at
+                            checkout.
+                        </p>
+                        <button class="mt-2 font-semibold text-blue-600">
+                            View all offers
+                        </button>
                     </div>
                 </div>
 
@@ -152,19 +378,24 @@
                     <h3 class="mb-2 font-semibold">Delivery</h3>
                     <div class="flex gap-2">
                         <input id="pincode" maxlength="6" inputmode="numeric" placeholder="Enter delivery pincode"
-                            class="w-full border-b px-1 py-2 outline-none focus:border-blue-600">
-                        <button id="checkDelivery" class="font-semibold text-blue-600">Check</button>
+                            class="w-full border-b px-1 py-2 outline-none focus:border-blue-600" />
+                        <button id="checkDelivery" class="font-semibold text-blue-600">
+                            Check
+                        </button>
                     </div>
-                    <p id="deliveryMessage" class="mt-2 text-xs text-slate-500">Enter your pincode to check delivery
-                        availability.</p>
+                    <p id="deliveryMessage" class="mt-2 text-xs text-slate-500">
+                        Enter your pincode to check delivery availability.
+                    </p>
                 </div>
 
                 <div class="mb-5 grid grid-cols-2 gap-3">
-                    <div class="rounded-lg border p-3 text-sm"><span class="text-xl">↩</span>
+                    <div class="rounded-lg border p-3 text-sm">
+                        <span class="text-xl">↩</span>
                         <p class="mt-1 font-semibold">7 Days Return</p>
                         <p class="text-xs text-slate-500">Easy return policy</p>
                     </div>
-                    <div class="rounded-lg border p-3 text-sm"><span class="text-xl">✓</span>
+                    <div class="rounded-lg border p-3 text-sm">
+                        <span class="text-xl">✓</span>
                         <p class="mt-1 font-semibold">Quality Assured</p>
                         <p class="text-xs text-slate-500">Verified product details</p>
                     </div>
@@ -172,10 +403,12 @@
 
                 <div class="sticky-buy grid grid-cols-2 gap-2 bg-white py-2">
                     <button id="addToCart"
-                        class="rounded-xl border border-slate-300 bg-white py-3 font-bold hover:bg-slate-50">Add to
-                        cart</button>
-                    <button id="buyNow" class="rounded-xl bg-yellow-400 py-3 font-bold hover:bg-yellow-500">Buy
-                        now</button>
+                        class="rounded-xl border border-slate-300 bg-white py-3 font-bold hover:bg-slate-50">
+                        Add to cart
+                    </button>
+                    <button id="buyNow" class="rounded-xl bg-yellow-400 py-3 font-bold hover:bg-yellow-500">
+                        Buy now
+                    </button>
                 </div>
             </section>
         </div>
@@ -200,8 +433,8 @@
     <div id="sizeModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4">
         <div class="w-full max-w-md rounded-xl bg-white p-5 shadow-xl">
             <div class="mb-4 flex items-center justify-between">
-                <h2 id="sizeChartTitle" class="text-lg font-bold">Size Chart</h2><button id="closeSizeModal"
-                    class="text-2xl">×</button>
+                <h2 id="sizeChartTitle" class="text-lg font-bold">Size Chart</h2>
+                <button id="closeSizeModal" class="text-2xl">×</button>
             </div>
             <table id="sizeChartTable" class="w-full text-left text-sm">
                 <thead>
@@ -249,7 +482,8 @@
             reviewCount: 52234,
             price: 319,
             originalPrice: 2999,
-            description: "Lightweight everyday sports shoes designed for comfortable walking, casual outings and daily use. The lace-up closure helps provide a secure fit. Check the selected size and product images before ordering.",
+            description:
+                "Lightweight everyday sports shoes designed for comfortable walking, casual outings and daily use. The lace-up closure helps provide a secure fit. Check the selected size and product images before ordering.",
             colors: [
                 {
                     name: "White, Black",
@@ -258,8 +492,8 @@
                         "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=90",
                         "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=900&q=90",
                         "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=900&q=90",
-                        "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=900&q=90"
-                    ]
+                        "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=900&q=90",
+                    ],
                 },
                 {
                     name: "Grey, Black",
@@ -268,46 +502,69 @@
                         "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=900&q=90",
                         "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=90",
                         "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=900&q=90",
-                        "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=900&q=90"
-                    ]
-                }
+                        "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=900&q=90",
+                    ],
+                },
             ],
             sizes: ["6", "7", "8", "9", "10"],
             specifications: {
-                "Brand": "BRUTON",
-                "Model": "-740 EVA",
+                Brand: "BRUTON",
+                Model: "-740 EVA",
                 "Ideal For": "Men",
-                "Closure": "Lace-Ups",
-                "Occasion": "Sports, Casual",
+                Closure: "Lace-Ups",
+                Occasion: "Sports, Casual",
                 "Outer Material": "Synthetic",
                 "Sole Material": "EVA",
-                "Country of Origin": "India"
+                "Country of Origin": "India",
             },
             sizeChart: {
                 title: "Shoe Size Chart",
                 headers: ["UK Size", "Foot length (cm)"],
-                rows: [["6", "24.5"], ["7", "25.4"], ["8", "26.2"], ["9", "27.1"], ["10", "27.9"]]
-            }
+                rows: [
+                    ["6", "24.5"],
+                    ["7", "25.4"],
+                    ["8", "26.2"],
+                    ["9", "27.1"],
+                    ["10", "27.9"],
+                ],
+            },
         };
 
-        const $ = id => document.getElementById(id);
-        const money = value => "₹" + Number(value).toLocaleString("en-IN");
-        const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, character => ({
-            "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-        })[character]);
+        const $ = (id) => document.getElementById(id);
+        const money = (value) => "₹" + Number(value).toLocaleString("en-IN");
+        const escapeHtml = (value) =>
+            String(value ?? "").replace(
+                /[&<>"']/g,
+                (character) =>
+                    ({
+                        "&": "&amp;",
+                        "<": "&lt;",
+                        ">": "&gt;",
+                        '"': "&quot;",
+                        "'": "&#39;",
+                    })[character],
+            );
 
         function getSelectedProduct() {
             const productId = new URLSearchParams(location.search).get("id");
             if (!productId) return fallbackProduct;
 
-            const catalogProduct = (window.productData || []).find(item => String(item.id) === productId);
+            const catalogProduct = (window.productData || []).find(
+                (item) => String(item.id) === productId,
+            );
             if (catalogProduct) return catalogProduct;
 
             try {
-                const storedProduct = JSON.parse(sessionStorage.getItem("selectedProduct") || "null");
-                if (storedProduct && String(storedProduct.id) === productId) return storedProduct;
+                const storedProduct = JSON.parse(
+                    sessionStorage.getItem("selectedProduct") || "null",
+                );
+                if (storedProduct && String(storedProduct.id) === productId)
+                    return storedProduct;
             } catch (error) {
-                console.error("Could not read the selected product from session storage:", error);
+                console.error(
+                    "Could not read the selected product from session storage:",
+                    error,
+                );
             }
 
             return fallbackProduct;
@@ -316,27 +573,37 @@
         function normalizeProduct(source) {
             const filters = source.filters || {};
             const colors = source.colors?.length
-                ? source.colors.map(color => ({ ...color, images: [...(color.images || [])] }))
-                : [{
-                    name: filters.Color || "Default",
-                    swatch: "#e5e7eb",
-                    images: source.images?.length ? [...source.images] : [source.image].filter(Boolean)
-                }];
-            const imagePlaceholder = "https://placehold.co/700x900?text=Product+Image";
-            colors.forEach(color => {
+                ? source.colors.map((color) => ({
+                    ...color,
+                    images: [...(color.images || [])],
+                }))
+                : [
+                    {
+                        name: filters.Color || "Default",
+                        swatch: "#e5e7eb",
+                        images: source.images?.length
+                            ? [...source.images]
+                            : [source.image].filter(Boolean),
+                    },
+                ];
+            const imagePlaceholder =
+                "https://placehold.co/700x900?text=Product+Image";
+            colors.forEach((color) => {
                 if (!color.images.length) color.images = [imagePlaceholder];
             });
 
             const sizes = source.sizes?.length
                 ? source.sizes
-                : filters.Size ? [filters.Size] : [];
+                : filters.Size
+                    ? [filters.Size]
+                    : [];
             const categoryPath = source.categoryPath?.length
                 ? source.categoryPath
                 : [source.category || "Products"];
             const specifications = source.specifications || {
                 Brand: source.brand || "—",
                 Category: categoryPath.join(" / "),
-                ...filters
+                ...filters,
             };
             const originalPrice = Number(source.originalPrice || source.price || 0);
             const price = Number(source.price || 0);
@@ -350,12 +617,14 @@
                 specifications,
                 price,
                 originalPrice,
-                discount: originalPrice > price && originalPrice > 0
-                    ? Math.round((1 - price / originalPrice) * 100)
-                    : 0,
-                description: source.description
-                    || `${source.title} by ${source.brand || "the selected brand"}. Product details and available options are based on the catalog information provided.`,
-                sizeChart: source.sizeChart || null
+                discount:
+                    originalPrice > price && originalPrice > 0
+                        ? Math.round((1 - price / originalPrice) * 100)
+                        : 0,
+                description:
+                    source.description ||
+                    `${source.title} by ${source.brand || "the selected brand"}. Product details and available options are based on the catalog information provided.`,
+                sizeChart: source.sizeChart || null,
             };
         }
 
@@ -368,37 +637,61 @@
 
         function renderGallery() {
             const images = product.colors[selectedColor].images;
-            $("productGallery").innerHTML = images.map((src, index) => `
+            $("productGallery").innerHTML = images
+                .map(
+                    (src, index) => `
                 <button class="gallery-main thumb ${selectedImage === index ? "active" : ""} ${images.length === 1 ? "sm:col-span-2" : ""} overflow-hidden rounded-xl"
                     data-image="${index}" aria-label="View product image ${index + 1}">
                     <img src="${escapeHtml(src)}" alt="${escapeHtml(product.title)} image ${index + 1}"
                         class="h-[360px] w-full object-contain sm:h-[480px]">
-                </button>`).join("");
-            $("productGallery").querySelectorAll("img").forEach(image => {
-                image.addEventListener("error", () => {
-                    image.src = "https://placehold.co/700x900?text=Product+Image";
-                }, { once: true });
-            });
+                </button>`,
+                )
+                .join("");
+            $("productGallery")
+                .querySelectorAll("img")
+                .forEach((image) => {
+                    image.addEventListener(
+                        "error",
+                        () => {
+                            image.src = "https://placehold.co/700x900?text=Product+Image";
+                        },
+                        { once: true },
+                    );
+                });
         }
 
         function renderColors() {
             $("selectedColorText").textContent = product.colors[selectedColor].name;
-            $("colorOptions").innerHTML = product.colors.map((color, index) => `
+            $("colorOptions").innerHTML = product.colors
+                .map(
+                    (color, index) => `
                 <button class="color-btn ${index === selectedColor ? "selected" : ""} h-20 w-20 overflow-hidden rounded-xl border bg-slate-100 p-1"
                     data-color="${index}" title="${escapeHtml(color.name)}">
                     <img src="${escapeHtml(color.images[0])}" alt="${escapeHtml(color.name)}"
                         class="h-full w-full rounded-lg object-cover">
-                </button>`).join("");
-            $("colorOptions").querySelectorAll("img").forEach(image => {
-                image.addEventListener("error", () => {
-                    image.src = "https://placehold.co/100?text=Color";
-                }, { once: true });
-            });
+                </button>`,
+                )
+                .join("");
+            $("colorOptions")
+                .querySelectorAll("img")
+                .forEach((image) => {
+                    image.addEventListener(
+                        "error",
+                        () => {
+                            image.src = "https://placehold.co/100?text=Color";
+                        },
+                        { once: true },
+                    );
+                });
         }
 
         function renderSizes() {
-            $("sizeOptions").innerHTML = product.sizes.map(size => `
-                <button data-size="${escapeHtml(size)}" class="size-btn h-12 min-w-14 rounded-xl border px-4 text-sm ${selectedSize === size ? "selected" : ""}">${escapeHtml(size)}</button>`).join("");
+            $("sizeOptions").innerHTML = product.sizes
+                .map(
+                    (size) => `
+                <button data-size="${escapeHtml(size)}" class="size-btn h-12 min-w-14 rounded-xl border px-4 text-sm ${selectedSize === size ? "selected" : ""}">${escapeHtml(size)}</button>`,
+                )
+                .join("");
         }
 
         function renderSizeChart() {
@@ -411,19 +704,30 @@
             headers.forEach((header, index) => {
                 header.textContent = chart.headers?.[index] || "";
             });
-            $("sizeChartBody").innerHTML = (chart.rows || []).map(row => `
-                <tr class="border-b">${row.map(value => `<td class="py-2">${escapeHtml(value)}</td>`).join("")}</tr>
-            `).join("");
+            $("sizeChartBody").innerHTML = (chart.rows || [])
+                .map(
+                    (row) => `
+                <tr class="border-b">${row.map((value) => `<td class="py-2">${escapeHtml(value)}</td>`).join("")}</tr>
+            `,
+                )
+                .join("");
         }
 
         function renderProduct() {
             $("breadcrumbName").textContent = product.title;
-            $("breadcrumbPath").textContent = ["Home", ...product.categoryPath].join(" / ");
+            $("breadcrumbPath").textContent = [
+                "Home",
+                ...product.categoryPath,
+            ].join(" / ");
             $("productTitle").textContent = [
                 product.title,
-                product.colors[selectedColor].name !== "Default" ? product.colors[selectedColor].name : "",
-                selectedSize
-            ].filter(Boolean).join(" · ");
+                product.colors[selectedColor].name !== "Default"
+                    ? product.colors[selectedColor].name
+                    : "",
+                selectedSize,
+            ]
+                .filter(Boolean)
+                .join(" · ");
             $("rating").textContent = `${product.rating} ★`;
             $("reviews").textContent = product.reviewCount
                 ? `${Number(product.reviewCount).toLocaleString("en-IN")} Ratings & Reviews`
@@ -432,12 +736,20 @@
             $("oldPrice").textContent = money(product.originalPrice);
             $("price").textContent = money(product.price);
             $("description").textContent = product.description;
-            $("specifications").innerHTML = Object.entries(product.specifications).map(([key, value]) => `
-                <div class="grid grid-cols-2 gap-4 py-3"><span class="text-slate-500">${escapeHtml(key)}</span><span>${escapeHtml(value)}</span></div>`).join("");
-            $("colorSection").classList.toggle("hidden",
-                product.colors.length === 1 && product.colors[0].name === "Default");
+            $("specifications").innerHTML = Object.entries(product.specifications)
+                .map(
+                    ([key, value]) => `
+                <div class="grid grid-cols-2 gap-4 py-3"><span class="text-slate-500">${escapeHtml(key)}</span><span>${escapeHtml(value)}</span></div>`,
+                )
+                .join("");
+            $("colorSection").classList.toggle(
+                "hidden",
+                product.colors.length === 1 && product.colors[0].name === "Default",
+            );
             $("sizeSection").classList.toggle("hidden", product.sizes.length === 0);
-            $("sizeLabel").textContent = product.filter?.includes("shoes") ? "Select Shoe Size" : "Select Size";
+            $("sizeLabel").textContent = product.filter?.includes("shoes")
+                ? "Select Shoe Size"
+                : "Select Size";
             $("reviews").classList.toggle("hidden", !product.rating);
             $("adImage").src = product.colors[0].images[0];
             $("adImage").alt = product.title;
@@ -460,7 +772,10 @@
         function addCart() {
             if (product.sizes.length && !selectedSize) {
                 $("sizeError").classList.remove("hidden");
-                $("sizeOptions").scrollIntoView({ behavior: "smooth", block: "center" });
+                $("sizeOptions").scrollIntoView({
+                    behavior: "smooth",
+                    block: "center",
+                });
                 return false;
             }
             cartCount++;
@@ -468,7 +783,7 @@
             return true;
         }
 
-        $("colorOptions").addEventListener("click", event => {
+        $("colorOptions").addEventListener("click", (event) => {
             const button = event.target.closest("[data-color]");
             if (!button) return;
             selectedColor = Number(button.dataset.color);
@@ -476,12 +791,12 @@
             renderProduct();
         });
 
-        $("sizeOptions").addEventListener("click", event => {
+        $("sizeOptions").addEventListener("click", (event) => {
             const button = event.target.closest("[data-size]");
             if (button) selectSize(button.dataset.size);
         });
 
-        $("productGallery").addEventListener("click", event => {
+        $("productGallery").addEventListener("click", (event) => {
             const imageButton = event.target.closest("[data-image]");
             if (imageButton) {
                 selectedImage = Number(imageButton.dataset.image);
@@ -492,12 +807,15 @@
         $("addToCart").addEventListener("click", () => {
             if (addCart()) {
                 $("addToCart").textContent = "Added ✓";
-                setTimeout(() => $("addToCart").textContent = "Add to cart", 1200);
+                setTimeout(() => ($("addToCart").textContent = "Add to cart"), 1200);
             }
         });
 
         $("buyNow").addEventListener("click", () => {
-            if (addCart()) alert(`Demo checkout\\n${product.title}\\nColor: ${product.colors[selectedColor].name}\\nSize: ${selectedSize}\\nTotal: ${money(product.price)}`);
+            if (addCart())
+                alert(
+                    `Demo checkout\\n${product.title}\\nColor: ${product.colors[selectedColor].name}\\nSize: ${selectedSize}\\nTotal: ${money(product.price)}`,
+                );
         });
 
         $("wishlistButton").addEventListener("click", () => {
@@ -506,21 +824,36 @@
             $("wishlistButton").classList.toggle("text-red-500", wishlisted);
         });
 
-        $("sizeChartButton").addEventListener("click", () => $("sizeModal").classList.replace("hidden", "flex"));
-        $("closeSizeModal").addEventListener("click", () => $("sizeModal").classList.replace("flex", "hidden"));
-        $("sizeModal").addEventListener("click", e => { if (e.target === $("sizeModal")) $("sizeModal").classList.replace("flex", "hidden"); });
+        $("sizeChartButton").addEventListener("click", () =>
+            $("sizeModal").classList.replace("hidden", "flex"),
+        );
+        $("closeSizeModal").addEventListener("click", () =>
+            $("sizeModal").classList.replace("flex", "hidden"),
+        );
+        $("sizeModal").addEventListener("click", (e) => {
+            if (e.target === $("sizeModal"))
+                $("sizeModal").classList.replace("flex", "hidden");
+        });
 
         $("checkDelivery").addEventListener("click", () => {
             const pin = $("pincode").value.trim();
             $("deliveryMessage").textContent = /^\\d{6}$/.test(pin)
                 ? `Delivery availability for ${pin}: Demo check — connect a delivery API for real results.`
                 : "Please enter a valid 6-digit pincode.";
-            $("deliveryMessage").className = /^\\d{6}$/.test(pin) ? "mt-2 text-xs text-green-700" : "mt-2 text-xs text-red-600";
+            $("deliveryMessage").className = /^\\d{6}$/.test(pin)
+                ? "mt-2 text-xs text-green-700"
+                : "mt-2 text-xs text-red-600";
         });
 
         $("shareButton").addEventListener("click", async () => {
             if (navigator.share) {
-                try { await navigator.share({ title: product.title, text: product.title, url: location.href }); } catch (_) { }
+                try {
+                    await navigator.share({
+                        title: product.title,
+                        text: product.title,
+                        url: location.href,
+                    });
+                } catch (_) { }
             } else {
                 alert("Share is not supported in this browser.");
             }

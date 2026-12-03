@@ -127,20 +127,20 @@ const productCategoryPaths = {
         "trunk-vest": ["Clothing and Accessories", "Bottomwear", "Trunk,vest"],
         "sports-shoes": ["Clothing and Accessories", "Footwear", "Men's Footwear", "Sports Shoes"],
         "casual-shoes": ["Clothing and Accessories", "Footwear", "Men's Footwear", "Casual Shoes"],
-        clogs: ["Clothing and Accessories", "Footwear", "Men's Footwear", "Clogs"],
+        "clogs": ["Clothing and Accessories", "Footwear", "Men's Footwear", "Clogs"],
         "women-shoes": ["Clothing and Accessories", "Footwear", "Women's Footwear", "Women Shoes"],
         "tee-shirts": ["Clothing and Accessories", "Topwear", "T-Shirts"],
-        shirts: ["Clothing and Accessories", "Topwear", "Shirts"],
+        "shirts": ["Clothing and Accessories", "Topwear", "Shirts"],
         "kurta-pajama": ["Clothing and Accessories", "Topwear", "Kurta Pajama"],
         "kurta-sets": ["Clothing and Accessories", "Topwear", "Kurta Sets"],
         "dresses-coords": ["Clothing and Accessories", "Western Wear", "Dresses, Coords"],
-        sarees: ["Clothing and Accessories", "Ethnic Wear", "Sarees"],
-        kurtis: ["Clothing and Accessories", "Ethnic Wear", "Kurtis"],
+        "sarees": ["Clothing and Accessories", "Ethnic Wear", "Sarees"],
+        "kurtis": ["Clothing and Accessories", "Ethnic Wear", "Kurtis"],
         "mens-sweaters": ["Clothing and Accessories", "Winter Wear", "Sweaters and Cardigans", "Men's Sweaters"],
         "womens-sweaters": ["Clothing and Accessories", "Winter Wear", "Sweaters and Cardigans", "Women's Sweaters"],
 
     },
-    mobile: { default: ["Mobiles and Accessories", "Mobiles"] },
+    mobile: { "Mobiles": ["Mobiles and Accessories", "Mobiles"] },
     book: { default: ["Books and Media", "Books"] },
     electronic: { default: ["Electronics", "Gadgets"] },
     beauty: { default: ["Beauty and Personal Care", "Beauty"] },
@@ -154,11 +154,18 @@ const productCategoryPaths = {
     wheel: { default: ["Vehicles", "Two Wheelers"] }
 };
 
+//Product တစ်ခုရဲ့ Category Path ကို ရှာပေးတာပါ။
 function getProductCategoryPath(categoryName, filterName, selectedItem) {
     const product = (window.productData || []).find(item =>
         item.category === categoryName && item.filter === filterName
     );
     if (product?.categoryPath) return product.categoryPath;
+    if (categoryName === "mobile" && selectedItem?.name) {
+        return ["Mobiles and Accessories", "Mobiles", selectedItem.name];
+    }
+    if (categoryName === "electronic" && selectedItem?.name) {
+        return ["Electronics", "Gadgets", selectedItem.name];
+    }
 
     const categoryPaths = productCategoryPaths[categoryName] || {};
     // console.log('categoryPaths', categoryPaths);
@@ -169,16 +176,19 @@ function getProductCategoryPath(categoryName, filterName, selectedItem) {
     return configuredPath || [categoryName, selectedItem?.name || "All"];
 }
 
+//Category ကို Click လုပ်တဲ့အခါ သွားမယ့် URL ကို ဖန်တီးပေးတာပါ။
 function categoryListUrl(categoryName, filterName, path = []) {
     const params = new URLSearchParams({ category: categoryName, filter: filterName });
     if (path.length) params.set("path", JSON.stringify(path));
     return `product-list-page.html?${params.toString()}`;
 }
+//JSON.stringify() က Array ကို String အဖြစ် ပြောင်းပေးတာပါ။
 
 function isCategoryPathPrefix(prefix, path) {
     return prefix.length <= path.length && prefix.every((label, index) => label === path[index]);
 }
 
+//URL ကနေ ရလာတဲ့ Category Path က တကယ်ရှိတဲ့ Product Category နဲ့ ကိုက်ညီလား စစ်ပေးပါတယ်။
 function validCatalogCategoryPath(categoryName, requestedPath) {
     if (!Array.isArray(requestedPath) || !requestedPath.every(label => typeof label === "string")) return [];
 
@@ -186,7 +196,7 @@ function validCatalogCategoryPath(categoryName, requestedPath) {
         .filter(product => product.category === categoryName && Array.isArray(product.categoryPath))
         .map(product => product.categoryPath);
     const legacyPaths = (categoryBannerData[categoryName] || [])
-        .filter(item => item.filter)
+        .filter(item => item.filter && item.filter !== "all")
         .map(item => getProductCategoryPath(categoryName, item.filter, item));
     const paths = [...catalogPaths, ...legacyPaths];
 
@@ -195,6 +205,7 @@ function validCatalogCategoryPath(categoryName, requestedPath) {
         : [];
 }
 
+//Category အလိုက် ဘယ် Filter တွေ ပြရမလဲ ဆုံးဖြတ်ပေးပါတယ်။
 function getProductFacetGroups(categoryName, filterName) {
     if (categoryName === "fashion") {
         const path = getProductCategoryPath(categoryName, filterName);
@@ -213,6 +224,7 @@ function getProductFacetGroups(categoryName, filterName) {
     return productFilterOptions[categoryName] || productFilterOptions.electronic;
 }
 
+//Product List Page ရဲ့ ဘယ်ဘက်မှာရှိတဲ့ Category Sidebar ကို ဖန်တီးပေးပါတယ်။
 function renderProductCategories(categoryName, filterName, selectedItem, requestedPath) {
     const container = document.getElementById("categoryFilters");
     const catalogProducts = (window.productData || []).filter(product =>
@@ -285,6 +297,7 @@ function renderCatalogCategories(container, categoryName, filterName, products, 
         ? products.filter(product => isCategoryPathPrefix(currentPath, product.categoryPath))
         : products;
 
+    //Unique Category တွေကို စုစည်းဖို့ အသုံးပြုထားပါတယ်
     const branchMap = new Map();
     visibleProducts.forEach(product => {
         const label = product.categoryPath[currentPath.length];
@@ -324,6 +337,7 @@ function renderCatalogCategories(container, categoryName, filterName, products, 
     container.innerHTML = `${ancestorLinks}${branchHeading}${childLinks}`;
 }
 
+//Product List Page ရဲ့ ဘယ်ဘက်မှာရှိတဲ့ Filter Sidebar ကို HTML အဖြစ် ဖန်တီးပေးပါတယ်။
 function renderProductFacetGroups(groups) {
     const container = document.getElementById("filterGroups");
 
@@ -365,6 +379,7 @@ function renderProductFacetGroups(groups) {
     }).join("");
 }
 
+//Function က User ရွေးထားတဲ့ Filter တွေကို Active Filter Chips အဖြစ် ပြပေးပါတယ်။
 function updateActiveProductFilters() {
     const activeFilters = document.getElementById("activeFilters");
     const checkedInputs = [...document.querySelectorAll("#filterGroups input[data-filter-input]:checked")];
@@ -384,6 +399,7 @@ function updateActiveProductFilters() {
     activeFilters.classList.toggle("hidden", chips.length === 0);
 }
 
+//Category နဲ့ Filter အလိုက် Sample Product Name တွေ ဖန်တီးပေးပါတယ်။
 function getSampleProductTitles(categoryName, filterName, filterLabel) {
     if (categoryName === "mobile") {
         if (filterName === "all") {
@@ -425,10 +441,12 @@ function getSampleProductTitles(categoryName, filterName, filterLabel) {
     ];
 }
 
+//Category Name ရဲ့ ပထမစာလုံးကို Capital Letter ပြောင်းပေးပါတယ်။//fashion => Fashion, mobile => Mobile
 function categoryLabelFor(categoryName) {
     return categoryName.charAt(0).toUpperCase() + categoryName.slice(1);
 }
 
+//Category နဲ့ Filter အလိုက် Sample Product Name တွေ ဖန်တီးပေးပါတယ်။ဒီ Function က Product Data တွေကို ရယူပေးပါတယ်။
 function getSampleProducts(categoryName, filterName, filterLabel, facetGroups) {
     const catalogProducts = (window.productData || []).filter(product =>
         product.category === categoryName
@@ -497,13 +515,14 @@ function getSampleProducts(categoryName, filterName, filterLabel, facetGroups) {
     });
 }
 
+//ဒီ Function က Product တွေကို Grid Layout နဲ့ ပြသပေးပါတယ်။
 function renderProductCards(products) {
     const grid = document.getElementById("productGrid");
     const emptyState = document.getElementById("emptyState");
 
     grid.innerHTML = products.map(product => `
         <article class="group min-w-0 border-r border-b border-gray-100 p-3 transition-shadow hover:shadow-md sm:p-4">
-            <div class="relative mb-3 flex h-48 items-center justify-center overflow-hidden bg-[#f7f8fa] sm:h-60">
+            <div class="relative mb-3 flex h-48 items-center justify-center overflow-hidden bg-[#faf8f7] sm:h-60">
                 <a data-product-detail data-product-id="${product.id}"
                     href="productdetail.html?id=${encodeURIComponent(product.id)}"
                     aria-label="View ${product.title}" class="flex h-full w-full items-center justify-center">
@@ -559,6 +578,7 @@ function renderProductCards(products) {
     emptyState.classList.toggle("hidden", products.length > 0);
 }
 
+//ဒီ Function က အပေါ်မှာ ရေးထားတဲ့ Function တွေကို စုပေါင်းပြီး Product List Page တစ်ခုလုံးကို အလုပ်လုပ်စေပါတယ်။
 async function initProductListPage(requestedCategoryName, requestedFilterName = "all", requestedCategoryPath = []) {
     const categoryName = Object.hasOwn(categoryBannerData, requestedCategoryName)
         ? requestedCategoryName

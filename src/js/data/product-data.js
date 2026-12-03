@@ -94,7 +94,7 @@ window.productData = [
         id: "fashion-womens-sweater-002",
         category: "fashion",
         filter: "womens-sweaters",
-        categoryPath: ["Clothing and Accessories", "Winter Wear", "Sweaters and Cardigans", "Women's Sweaters"],
+        categoryPath: [" ", "Winter Wear", "Sweaters and Cardigans", "Women's Sweaters"],
         title: "Women's Button Front Cardigan",
         brand: "Adidas",
         image: "assets/category/fashion/products/front-cardigan.jpeg",
@@ -102,5 +102,174 @@ window.productData = [
         originalPrice: 2499,
         rating: 4.2,
         filters: { Brand: "Adidas", Gender: "Women", Color: "Blue", Fabric: "Wool" }
+    },
+    {
+        id: "mobile-oneplus-001",
+        category: "mobile",
+        filter: "oneplus",
+        categoryPath: ["Mobiles and Accessories", "Mobiles", "OnePlus"],
+        title: "OnePlus Nord 5G Smartphone",
+        brand: "OnePlus",
+        image: "assets/products/p1.jpeg",
+        price: 24999,
+        originalPrice: 29999,
+        rating: 4.4,
+        filters: {
+            Brand: "OnePlus",
+            RAM: "8 GB",
+            "Internal Storage": "128 GB",
+            "Screen Size": "Above 6.0 inch",
+            "Primary Camera": "12 - 48 MP",
+            "Battery Capacity": "4000 - 5000 mAh",
+            "Operating System": "Android"
+        }
+    },
+    {
+        id: "mobile-oneplus-02",
+        category: "mobile",
+        filter: "oneplus",
+        categoryPath: ["Mobiles and Accessories", "Mobiles", "OnePlus"],
+        title: "OnePlus Nord 5G Smartphone",
+        brand: "OnePlus",
+        image: "assets/products/p5.jpeg",
+        price: 24999,
+        originalPrice: 29999,
+        rating: 4.4,
+        filters: {
+            Brand: "OnePlus",
+            RAM: "8 GB",
+            "Internal Storage": "128 GB",
+            "Screen Size": "Above 6.0 inch",
+            "Primary Camera": "12 - 48 MP",
+            "Battery Capacity": "4000 - 5000 mAh",
+            "Operating System": "Android"
+        }
+    },
+    {
+        id: "mobile-oneplus-003",
+        category: "mobile",
+        filter: "oneplus",
+        categoryPath: ["Mobiles and Accessories", "Mobiles", "OnePlus"],
+        title: "OnePlus Nord 5G Smartphone",
+        brand: "OnePlus",
+        image: "assets/products/p1.jpeg",
+        price: 24999,
+        originalPrice: 29999,
+        rating: 4.4,
+        filters: {
+            Brand: "OnePlus",
+            RAM: "8 GB",
+            "Internal Storage": "128 GB",
+            "Screen Size": "Above 6.0 inch",
+            "Primary Camera": "12 - 48 MP",
+            "Battery Capacity": "4000 - 5000 mAh",
+            "Operating System": "Android"
+        }
+    },
+    {
+        id: "mobile-poco-001",
+        category: "mobile",
+        filter: "poco",
+        categoryPath: ["Mobiles and Accessories", "Mobiles", "POCO"],
+        title: "POCO X8 Pro 5G",
+        brand: "POCO",
+        image: "assets/products/p2.jpeg",
+        price: 22999,
+        originalPrice: 27999,
+        rating: 4.3,
+        filters: {
+            Brand: "POCO",
+            RAM: "8 GB",
+            "Internal Storage": "256 GB",
+            "Screen Size": "Above 6.0 inch",
+            "Primary Camera": "12 - 48 MP",
+            "Battery Capacity": "Above 5000 mAh",
+            "Operating System": "Android"
+        }
+    },
+    {
+        id: "mobile-realme-001",
+        category: "mobile",
+        filter: "realme",
+        categoryPath: ["Mobiles and Accessories", "Mobiles", "realme"],
+        title: "realme P4 5G Smartphone",
+        brand: "realme",
+        image: "assets/products/p3.jpeg",
+        price: 16999,
+        originalPrice: 19999,
+        rating: 4.2,
+        filters: {
+            Brand: "realme",
+            RAM: "6 GB",
+            "Internal Storage": "128 GB",
+            "Screen Size": "Above 6.0 inch",
+            "Primary Camera": "12 - 48 MP",
+            "Battery Capacity": "4000 - 5000 mAh",
+            "Operating System": "Android"
+        }
+    },
+    {
+        id: "mobile-samsung-001",
+        category: "mobile",
+        filter: "samsung",
+        categoryPath: ["Mobiles and Accessories", "Mobiles", "Samsung"],
+        title: "Samsung Galaxy S24 FE 5G",
+        brand: "Samsung",
+        image: "assets/products/p4.jpeg",
+        price: 34999,
+        originalPrice: 39999,
+        rating: 4.5,
+        filters: {
+            Brand: "Samsung",
+            RAM: "8 GB",
+            "Internal Storage": "256 GB",
+            "Screen Size": "Above 6.0 inch",
+            "Primary Camera": "Above 48 MP",
+            "Battery Capacity": "4000 - 5000 mAh",
+            "Operating System": "Android"
+        }
+    },
+    {
+        id: "mobile-ai-plus-001",
+        category: "mobile",
+        filter: "ai-plus",
+        categoryPath: ["Mobiles and Accessories", "Mobiles", "AI+"],
+        title: "AI+ Nova 2 Power 5G",
+        brand: "AI+",
+        image: "assets/products/p5.jpeg",
+        price: 9999,
+        originalPrice: 12999,
+        rating: 4.1,
+        filters: {
+            Brand: "AI+",
+            RAM: "4 GB",
+            "Internal Storage": "128 GB",
+            "Screen Size": "Above 6.0 inch",
+            "Primary Camera": "12 - 48 MP",
+            "Battery Capacity": "Above 5000 mAh",
+            "Operating System": "Android"
+        }
+    },
+    {
+        id: "mobile-iPhone-001",
+        category: "mobile",
+        filter: "iPhone",
+        categoryPath: ["Mobiles and Accessories", "Mobiles", "iPhone"],
+        title: "iPhone 14 Pro Max",
+        brand: "Apple",
+        image: "assets/products/p5.jpeg",
+        price: 9999,
+        originalPrice: 12999,
+        rating: 4.1,
+        filters: {
+            Brand: "Apple",
+            RAM: "4 GB",
+            "Internal Storage": "128 GB",
+            "Screen Size": "Above 6.0 inch",
+            "Primary Camera": "12 - 48 MP",
+            "Battery Capacity": "Above 5000 mAh",
+            "Operating System": "Android"
+        }
     }
+
 ];
